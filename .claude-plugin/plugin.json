@@ -1,0 +1,10 @@
+{
+  "name": "context-review",
+  "version": "1.0.0",
+  "description": "Ask Claude what its own context window is made of: the vocabulary that dominates it, a pie chart of what fills it named in the session's own words, and a health check for the four ways long contexts fail (poisoning, distraction, confusion, clash), with evidence.",
+  "author": {
+    "name": "Paul Hess"
+  },
+  "homepage": "https://github.com/idea2go2go/context-review-skill",
+  "license": "CC-BY-4.0"
+}
