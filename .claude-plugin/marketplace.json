@@ -1,6 +1,6 @@
 {
   "name": "context-review",
-  "description": "Home of the Context Review skill: ask Claude what its own context window is made of, and whether any of it is working against you.",
+  "description": "Home of the Context Review skill: a health check for a long Claude session, with evidence, plus a chart of what fills the context window.",
   "owner": {
     "name": "Paul Hess"
   },
@@ -8,7 +8,7 @@
     {
       "name": "context-review",
       "source": "./",
-      "description": "A Claude skill that reads its own context window and reports what fills it, in the session's own words, and how healthy it is.",
+      "description": "A Claude skill that diagnoses its own context window for the four ways long contexts fail, and shows what fills it in the session's own words.",
       "version": "1.0.0",
       "author": {
         "name": "Paul Hess"

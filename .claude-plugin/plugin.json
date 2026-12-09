@@ -1,7 +1,7 @@
 {
   "name": "context-review",
   "version": "1.0.0",
-  "description": "Ask Claude what its own context window is made of: the vocabulary that dominates it, a pie chart of what fills it named in the session's own words, and a health check for the four ways long contexts fail (poisoning, distraction, confusion, clash), with evidence.",
+  "description": "A health check for a long Claude session. Claude examines its own context window for the four ways long contexts fail (poisoning, distraction, confusion, clash), with a rating and evidence for each, lists what it has been treating as true but never verified, and charts what fills the window in the session's own words.",
   "author": {
     "name": "Paul Hess"
   },
